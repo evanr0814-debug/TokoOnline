@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome (untuk ikon) -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>Toko Online</h2>
+        <ul>
+            <li><a href="#" onclick="showSection('beranda')"><i class="fas fa-home"></i> Beranda</a></li>
+            <li><a href="#" onclick="showSection('all-produk')"><i class="fas fa-th-large"></i> All Produk</a></li>
+            <li><a href="#" onclick="showSection('kategori')"><i class="fas fa-list"></i> Kategori</a></li>
+            <li><a href="#" onclick="showSection('event')"><i class="fas fa-bullhorn"></i> Event</a></li>
+            <li><a href="#" onclick="showSection('about')"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="#" onclick="showSection('services')"><i class="fas fa-concierge-bell"></i> Services</a></li>
+            <li><a href="#" onclick="showSection('contact')"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- KONTEN -->
+    <div class="main-content">
+
+        <!-- BERANDA -->
+        <section id="beranda" class="content active">
+            <h1>Selamat Datang di Toko Online</h1>
+            <p>Selamat datang di website kami. Temukan berbagai produk menarik dengan efek visual keren menggunakan CSS.</p>
+        </section>
+
+        <!-- ALL PRODUK -->
+        <section id="all-produk" class="content">
+            <h1>Semua Produk</h1>
+            <div class="produk-grid">
+                <div class="produk-card">
+                    <img src="https://www.teakpalace.com/image/catalog/artikel/gambar-makanan-paling-enak-sate-kambing.jpg" alt="Produk 1">
+                    <h3>Produk 1</h3>
+                    <p>Rp20.000</p>
+                    <button>Beli</button>
+                </div>
+                <div class="produk-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeZJ2-_1qmsJ7apNQS9Ik2tPwXiDFO5cBqtQ&s" alt="Produk 2">
+                    <h3>Produk 2</h3>
+                    <p>Rp15.000</p>
+                    <button>Detail</button>
+                </div>
+                <div class="produk-card">
+                    <img src="https://www.unileverfoodsolutions.co.id/id/inspirasi-chef/makanan-khas-daerah-yang-dimodifikasi/jcr:content/parsys/set1/row2/span12/textimage_1422366176/image.transform/jpeg-optimized/image.1750394277552.jpg" alt="Produk 3">
+                    <h3>Produk 3</h3>
+                    <p>Rp15.000</p>
+                    <button>Beli</button>
+                </div>
+                <div class="produk-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdJ7SdnSarwlZNTCRWSKBsg62ArRUoyb3tkQ&s" alt="Produk 4">
+                    <h3>Produk 4</h3>
+                    <p>Rp20.000</p>
+                    <button>Detail</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- KATEGORI -->
+        <section id="kategori" class="content">
+            <h1>Kategori Produk</h1>
+            <table class="kategori-table">
+                <tr>
+                    <th>Elektronik</th>
+                    <th>Fashion</th>
+                    <th>Aksesoris</th>
+                    <th>Software</th>
+                    <th>Jasa Desain</th>
+                </tr>
+            </table>
+        </section>
+
+        <!-- EVENT -->
+        <section id="event" class="content">
+            <h1>Event & Promo</h1>
+            <div class="event-card">
+                <h3>Promo Merdeka!</h3>
+                <p>Diskon 50% untuk semua produk selama bulan Agustus.</p>
+            </div>
+            <div class="event-card">
+                <h3>Workshop CSS Animation</h3>
+                <p>Pelajari cara membuat efek animasi keren di web secara gratis!</p>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="content">
+            <h1>Tentang Kami</h1>
+            <p>Website ini dibuat untuk mendemonstrasikan efek CSS pada gambar. Dibuat oleh siswa SMK jurusan RPL sebagai bagian dari pembelajaran HTML & CSS.</p>
+            <img src="foto.jpg" alt="Logo Tim" class="about-img">
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services" class="content">
+            <h1>Layanan Kami</h1>
+            <div class="service-grid">
+                <div class="service-item">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Pembuatan Website</h3>
+                    <p>Melayani pembuatan website profesional untuk bisnis dan pribadi.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Desain Grafis</h3>
+                    <p>Desain logo, banner, dan kebutuhan visual lain dengan gaya modern.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Pembuatan Game</h3>
+                    <p>Kembangkan game edukatif atau interaktif untuk berbagai platform.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-comments"></i>
+                    <h3>Konsultasi IT</h3>
+                    <p>Konsultasi terkait solusi digital dan transformasi teknologi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="content">
+            <h1>Hubungi Kami</h1>
+            <form>
+                <label>Nama:</label>
+                <input type="text" placeholder="Masukkan nama Anda">
+                <label>Email:</label>
+                <input type="email" placeholder="Masukkan email Anda">
+                <label>Pesan:</label>
+                <textarea placeholder="Tulis pesan Anda"></textarea>
+                <button type="submit">Kirim</button>
+            </form>
+
+            <div class="info">
+                <p><strong>Alamat:</strong> SMK Negeri Contoh, Jl. Pendidikan No.123</p>
+                <p><strong>Telepon:</strong> 0812-3456-7890</p>
+                <p><strong>Email:</strong> info@tokoonline.com</p>
+                <p>
+                    <strong>Media Sosial:</strong>
+                    <a href="#">Facebook</a> | 
+                    <a href="#">Instagram</a> | 
+                    <a href="#">YouTube</a> | 
+                    <a href="#">TikTok</a>
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- SCRIPT JS -->
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('.content').forEach(sec => sec.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+    </script>
+</body>
+</html>
